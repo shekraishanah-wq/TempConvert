@@ -37,6 +37,3 @@ Shek Raishana H.
 ### Fahrenheit to Celsius
 ![Fahrenheit to Celsius](Screenshot%202026-12-20%20204321.png)
 
-### Invalid input
-![Output Screenshot](EXACT-IMAGE-FILENAME.png)
-
