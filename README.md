@@ -27,3 +27,13 @@ Temperature in Fahrenheit = 212.00 deg F
 
 ## Author
 Shek Raishana H.
+
+
+## Output Screenshots
+
+### Celsius to Fahrenheit
+![Celsius to Fahrenheit](Screenshot%202026-12-20%20204301.png)
+
+### Fahrenheit to Celsius
+![Fahrenheit to Celsius](Screenshot%202026-12-20%20204321.png)
+
